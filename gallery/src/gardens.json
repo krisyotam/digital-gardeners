@@ -1,0 +1,20 @@
+[
+  { "id": "maggie-appleton", "name": "Maggie Appleton", "url": "https://maggieappleton.com/garden" },
+  { "id": "kris-yotam", "name": "Kris Yotam", "url": "https://krisyotam.com/" },
+  { "id": "xxiivv", "name": "XXIIVV", "url": "https://wiki.xxiivv.com/" },
+  { "id": "andy-matuschak", "name": "Andy Matuschak", "url": "https://notes.andymatuschak.org/" },
+  { "id": "jacky-zhao", "name": "Jacky Zhao", "url": "https://jzhao.xyz/" },
+  { "id": "kris-notes", "name": "Kris’s Working Notes", "url": "https://notes.krisyotam.com/" },
+  { "id": "gwern", "name": "Gwern", "url": "https://gwern.net/" },
+  { "id": "neil-mather", "name": "Neil Mather", "url": "https://commonplace.doubleloop.net/" },
+  { "id": "azlen-elza", "name": "Azlen Elza", "url": "https://notes.azlen.me/" },
+  { "id": "salman-ansari", "name": "Salman Ansari", "url": "https://salman.io/notes/" },
+  { "id": "buster-benson", "name": "Buster Benson", "url": "https://busterbenson.com/piles" },
+  { "id": "maxime-vaillancourt", "name": "Maxime Vaillancourt", "url": "https://maximevaillancourt.com/notes" },
+  { "id": "tom-critchlow", "name": "Tom Critchlow", "url": "https://tomcritchlow.com/" },
+  { "id": "paul-batchelor", "name": "Paul Batchelor", "url": "https://pbat.ch/wiki/" },
+  { "id": "shawn-wang", "name": "Shawn Wang", "url": "https://swyx.io/ideas?show=Essay" },
+  { "id": "blue-book", "name": "The Blue Book", "url": "https://lyz-code.github.io/blue-book/" },
+  { "id": "rosano", "name": "Rosano", "url": "https://ref.rosano.ca/" },
+  { "id": "soren-bjornstad", "name": "Soren Bjornstad", "url": "https://zettelkasten.sorenbjornstad.com/" }
+]

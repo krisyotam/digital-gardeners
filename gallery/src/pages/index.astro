@@ -1,0 +1,57 @@
+---
+import gardens from '../gardens.json';
+import '../style.css';
+
+const repository = 'https://github.com/krisyotam/digital-gardeners';
+const original = 'https://github.com/MaggieAppleton/digital-gardeners';
+const description = 'A collection of digital gardens, personal wikis, and public notebooks.';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>Digital Gardeners</title>
+  </head>
+  <body>
+    <header>
+      <div class="intro">
+        <h1>Digital Gardeners</h1>
+        <span class="count">{gardens.length} gardens</span>
+        <nav>
+          <a href={repository}>GitHub</a>
+          <a href={repository + '#digital-garden-directory'}>Directory</a>
+        </nav>
+      </div>
+      <p>{description}</p>
+    </header>
+    <main>
+      <ul>
+        {gardens.map(({ name, id, url }, i) => (
+          <li>
+            <a class="garden" href={url} target="_blank" rel="noopener noreferrer">
+              <div class="frame">
+                <img src={'./screenshots/' + id + '.webp'} alt="" width="720" height="944"
+                  loading={i < 6 ? 'eager' : 'lazy'} />
+              </div>
+              <div class="caption">
+                <span>{name}</span>
+                <span class="visit" aria-hidden="true">Visit
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3">
+                    <path d="M4 12 12 4M4 4H12V12" />
+                  </svg>
+                </span>
+              </div>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </main>
+    <footer>
+      <p>Original directory by <a href={original}>Maggie Appleton</a></p>
+      <p>Fork maintained by <a href="https://krisyotam.com/">Kris Yotam</a></p>
+      <p>All sites © their respective owners</p>
+    </footer>
+  </body>
+</html>
